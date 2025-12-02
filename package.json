@@ -1,0 +1,32 @@
+{
+  "name": "socialflow-editor",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "tailwind-merge": "^3.4.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.555.0",
+    "react-dom": "^19.2.0",
+    "react": "^19.2.0",
+    "@tiptap/extension-underline": "^3.11.1",
+    "@tiptap/extension-placeholder": "^3.11.1",
+    "@tiptap/starter-kit": "^3.11.1",
+    "@tiptap/react": "^3.11.1",
+    "emoji-picker-react": "^4.16.1",
+    "@tiptap/extension-character-count": "^3.11.1",
+    "@tiptap/extension-task-item": "^3.11.1",
+    "@tiptap/extension-task-list": "^3.11.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
